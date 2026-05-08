@@ -4,7 +4,7 @@ This repository contains the research manuscript for a comparative analysis of m
 
 ## Abstract
 The study of sentiment analysis of content on social media apps has emerged as a critical tool for understanding public opinion at a
-massive scale. Our paper presents to you a comparative study of five classical machine learning algorithms — Logistic Regression,
+massive scale. Our paper presents to you a comparative study of five classical machine learning algorithms - Logistic Regression,
 Random Forest, XGBoost, K-Nearest Neighbours (KNN), and Gradient Boosting, applied to sentiment classification across six publicly
 available datasets covering app reviews, YouTube comments, Twitter posts, emoji sequences, hate speech, and toxic content. Using
 TF-IDF vectorisation, we benchmark each model on Accuracy, Precision, Recall, F1-Score, and AUC-ROC. Logistic Regression proved
