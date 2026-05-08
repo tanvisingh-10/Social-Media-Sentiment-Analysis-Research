@@ -23,3 +23,11 @@ Research conducted under the guidance of **Dr. Jayanta Mondal**, KIIT University
 
 ## Files
 * [Social_Media_Sentiment_Analysis_Research_Paper.pdf](Social_Media_Sentiment_Analysis_Research_Paper.pdf) - Full Research Manuscript
+
+## Contributors
+* Tanvi Singh (@tanvisingh-10)
+* Tanisha Mondal
+* Pooja Mahato
+* Poulomi Paul
+* Anoop Kumar
+* Anshuman Banerjee
